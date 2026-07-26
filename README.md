@@ -104,7 +104,7 @@ Thanks to the open-source datasets, libraries, and the Python community that mad
 ## 🚀 Connect With Me
 
 📧 **Email:** *(paramitaadak891@gmail.com)*
-🔗 **LinkedIn:** *https://www.linkedin.com/in/Paramita Adak*
+🔗 **LinkedIn:** *https://www.linkedin.com/in/ParamitaAdak*
 🐙 **GitHub:** https://github.com/paramitaadak891-droid
 
 ---
