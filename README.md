@@ -88,24 +88,29 @@ Improve UI with charts and insights
 
 Add model comparison support
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Krishnendu Raut
-BTech | Machine Learning & Data Analytics Enthusiast
+**Paramita Adak**
+B.Tech in Computer Science & Engineering (CSE) | Machine Learning & AI Enthusiast
 
-⭐ Acknowledgement
+---
 
-Thanks to open-source datasets and libraries that made this project possible.
+## ⭐ Acknowledgement
 
-.
+Thanks to the open-source datasets, libraries, and the Python community that made this project possible.
 
-🚀 Connect With Me
+---
 
-📧 Email: rautkrishnendu21@gmail.com 
-🔗 LinkedIn:https://www.linkedin.com/in/krishnendu-raut 
-🐙 GitHub: - https://github.com/Saheb20004 
-Thanks for checking out this project!
+## 🚀 Connect With Me
 
-If this project helped you, feel free to ⭐ star the repo and share it with others learning
+📧 **Email:** *(paramitaadak891@gmail.com)*
+🔗 **LinkedIn:** *https://www.linkedin.com/in/Paramita Adak*
+🐙 **GitHub:** https://github.com/paramitaadak891-droid
 
-This project is for educational purposes only.
+---
+
+Thank you for checking out this project!
+
+If this project helped you, please consider giving the repository a ⭐ **Star** and sharing it with others who are learning Machine Learning and Python.
+
+**Disclaimer:** This project is intended for educational and learning purposes only.
